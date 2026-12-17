@@ -1,0 +1,188 @@
+{
+  "Negative": [
+    {
+      "term": "fuck",
+      "weight": 5.8085
+    },
+    {
+      "term": "sad",
+      "weight": 4.7648
+    },
+    {
+      "term": "worst",
+      "weight": 4.705
+    },
+    {
+      "term": "hate",
+      "weight": 4.6243
+    },
+    {
+      "term": "shit",
+      "weight": 4.5627
+    },
+    {
+      "term": "not",
+      "weight": 4.4329
+    },
+    {
+      "term": "fucking",
+      "weight": 4.2509
+    },
+    {
+      "term": "stupid",
+      "weight": 4.1143
+    },
+    {
+      "term": "sucks",
+      "weight": 3.8928
+    },
+    {
+      "term": "terrible",
+      "weight": 3.6281
+    },
+    {
+      "term": "worse",
+      "weight": 3.5438
+    },
+    {
+      "term": "don",
+      "weight": 3.4942
+    },
+    {
+      "term": "bad",
+      "weight": 3.4258
+    },
+    {
+      "term": "u2019t",
+      "weight": 3.3926
+    },
+    {
+      "term": "ass",
+      "weight": 3.2899
+    }
+  ],
+  "Neutral": [
+    {
+      "term": "gucci",
+      "weight": 2.4959
+    },
+    {
+      "term": "shawn",
+      "weight": 2.1522
+    },
+    {
+      "term": "do you",
+      "weight": 1.7733
+    },
+    {
+      "term": "bad blood",
+      "weight": 1.7155
+    },
+    {
+      "term": "kane",
+      "weight": 1.7076
+    },
+    {
+      "term": "murray",
+      "weight": 1.6576
+    },
+    {
+      "term": "nirvana",
+      "weight": 1.6542
+    },
+    {
+      "term": "at",
+      "weight": 1.6103
+    },
+    {
+      "term": "is there",
+      "weight": 1.6084
+    },
+    {
+      "term": "zayn",
+      "weight": 1.5937
+    },
+    {
+      "term": "question",
+      "weight": 1.5731
+    },
+    {
+      "term": "ps4",
+      "weight": 1.5668
+    },
+    {
+      "term": "milan",
+      "weight": 1.5263
+    },
+    {
+      "term": "kpop",
+      "weight": 1.49
+    },
+    {
+      "term": "naruto",
+      "weight": 1.4721
+    }
+  ],
+  "Positive": [
+    {
+      "term": "happy",
+      "weight": 6.8867
+    },
+    {
+      "term": "love",
+      "weight": 6.6942
+    },
+    {
+      "term": "great",
+      "weight": 6.268
+    },
+    {
+      "term": "good",
+      "weight": 6.1906
+    },
+    {
+      "term": "best",
+      "weight": 5.5155
+    },
+    {
+      "term": "excited",
+      "weight": 5.2676
+    },
+    {
+      "term": "amazing",
+      "weight": 5.1462
+    },
+    {
+      "term": "awesome",
+      "weight": 4.3228
+    },
+    {
+      "term": "nice",
+      "weight": 3.9028
+    },
+    {
+      "term": "fun",
+      "weight": 3.7675
+    },
+    {
+      "term": "perfect",
+      "weight": 3.5459
+    },
+    {
+      "term": "beautiful",
+      "weight": 3.5414
+    },
+    {
+      "term": "can wait",
+      "weight": 3.2438
+    },
+    {
+      "term": "cool",
+      "weight": 3.1525
+    },
+    {
+      "term": "glad",
+      "weight": 3.1402
+    }
+  ]
+}

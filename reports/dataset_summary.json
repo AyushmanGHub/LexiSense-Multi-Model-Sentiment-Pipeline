@@ -1,0 +1,76 @@
+{
+  "dataset": {
+    "source": "huggingface",
+    "name": "cardiffnlp/tweet_eval",
+    "subset": "sentiment",
+    "label_ids": [
+      -1,
+      0,
+      1
+    ],
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ]
+  },
+  "splits": {
+    "train": {
+      "rows": 45615,
+      "columns": [
+        "text",
+        "label"
+      ],
+      "missing_text": 0,
+      "missing_label": 0,
+      "empty_text": 0,
+      "duplicate_rows": 26,
+      "duplicate_texts": 29,
+      "class_distribution": {
+        "Negative": 7093,
+        "Neutral": 20673,
+        "Positive": 17849
+      },
+      "avg_char_length": 106.93,
+      "avg_word_count": 19.24
+    },
+    "validation": {
+      "rows": 2000,
+      "columns": [
+        "text",
+        "label"
+      ],
+      "missing_text": 0,
+      "missing_label": 0,
+      "empty_text": 0,
+      "duplicate_rows": 0,
+      "duplicate_texts": 0,
+      "class_distribution": {
+        "Negative": 312,
+        "Neutral": 869,
+        "Positive": 819
+      },
+      "avg_char_length": 107.54,
+      "avg_word_count": 19.44
+    },
+    "test": {
+      "rows": 12284,
+      "columns": [
+        "text",
+        "label"
+      ],
+      "missing_text": 0,
+      "missing_label": 0,
+      "empty_text": 0,
+      "duplicate_rows": 0,
+      "duplicate_texts": 0,
+      "class_distribution": {
+        "Negative": 3972,
+        "Neutral": 5937,
+        "Positive": 2375
+      },
+      "avg_char_length": 91.35,
+      "avg_word_count": 14.86
+    }
+  }
+}

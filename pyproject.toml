@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lexisense"
+version = "1.0.0"
+description = "Multi-class sentiment analysis and Streamlit dashboard built on TweetEval."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "xgboost",
+    "datasets",
+    "matplotlib",
+    "seaborn",
+    "plotly",
+    "nltk",
+    "emoji",
+    "pydantic",
+    "streamlit",
+    "joblib",
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

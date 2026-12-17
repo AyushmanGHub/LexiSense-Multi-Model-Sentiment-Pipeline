@@ -1,0 +1,119 @@
+# ============================================================
+# LexiSense — Configuration
+# ============================================================
+
+[project]
+name = "LexiSense: Multi-Model Text Classification & Sentiment Pipeline"
+version = "1.0.0"
+random_seed = 42
+plots_dir = "plots"
+reports_dir = "reports"
+model_dir = "models"
+
+[dataset]
+source = "huggingface"
+name = "cardiffnlp/tweet_eval"
+subset = "sentiment"
+train_split = "train"
+validation_split = "validation"
+test_split = "test"
+text_column = "text"
+label_column = "label"
+label_ids = [-1, 0, 1]
+labels = ["Negative", "Neutral", "Positive"]
+save_local = true
+data_dir = "data/raw"
+
+[preprocessing]
+lowercase = true
+remove_urls = true
+remove_html = true
+remove_mentions = false
+remove_hashtags = false
+remove_punctuation = false
+remove_stopwords = false
+preserve_negation = true
+handle_emojis = true
+min_token_length = 1
+
+[features]
+method = "tfidf"
+
+[features.tfidf]
+max_features = 30000
+ngram_range = [1, 2]
+min_df = 2
+max_df = 0.95
+sublinear_tf = true
+use_idf = true
+
+[features.bow]
+max_features = 30000
+ngram_range = [1, 2]
+min_df = 2
+max_df = 0.95
+
+[model]
+algorithm = "logistic_regression"
+
+[model.logistic_regression]
+C = 1.0
+max_iter = 1000
+class_weight = "balanced"
+solver = "lbfgs"
+
+[model.naive_bayes]
+alpha = 1.0
+
+[model.svm]
+C = 1.0
+class_weight = "balanced"
+
+[model.random_forest]
+n_estimators = 100
+max_depth = 30
+class_weight = "balanced"
+
+[model.xgboost]
+n_estimators = 100
+max_depth = 6
+learning_rate = 0.1
+
+[model.neural_network]
+hidden_layer_sizes = [64, 32]
+max_iter = 20
+early_stopping = true
+batch_size = 256
+
+[training]
+retrain = false
+cross_validation = true
+cv_folds = 5
+tune_hyperparameters = false
+scoring = "f1_macro"
+model_selection = "validation"
+
+[evaluation]
+metrics = [
+    "accuracy",
+    "precision",
+    "recall",
+    "f1",
+    "f1_macro"
+]
+save_confusion_matrix = true
+save_classification_report = true
+save_misclassified_samples = true
+
+[dashboard]
+host = "127.0.0.1"
+port = 8501
+theme = "dark"
+enable_batch_prediction = true
+enable_prediction_history = true
+enable_csv_download = true
+
+[logging]
+level = "INFO"
+save_logs = false
+log_dir = "logs"

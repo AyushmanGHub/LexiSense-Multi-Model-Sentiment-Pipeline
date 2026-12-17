@@ -1,0 +1,17 @@
+pandas
+numpy
+scikit-learn
+xgboost
+datasets
+matplotlib
+seaborn
+plotly
+nltk
+emoji
+pydantic
+streamlit
+joblib
+pytest
+jupyter
+ipykernel
+nbformat

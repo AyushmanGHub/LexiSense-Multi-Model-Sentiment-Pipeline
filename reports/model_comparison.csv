@@ -1,0 +1,7 @@
+algorithm,feature_method,accuracy,precision_macro,recall_macro,f1_macro,cv_score_mean,train_time_sec,selected
+logistic_regression,tfidf,0.6645,0.6363,0.6665,0.6433,0.6325,30.579,True
+svm,tfidf,0.677,0.673,0.6208,0.6365,,12.211,False
+neural_network,tfidf,0.6655,0.6575,0.6071,0.6222,,159.278,False
+random_forest,tfidf,0.5765,0.5583,0.5717,0.5552,,9.868,False
+xgboost,tfidf,0.616,0.6928,0.5238,0.5302,,97.999,False
+naive_bayes,tfidf,0.636,0.6926,0.5287,0.526,,7.673,False

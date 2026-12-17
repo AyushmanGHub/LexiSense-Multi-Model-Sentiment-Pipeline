@@ -1,0 +1,33 @@
+{
+  "project": "LexiSense: Multi-Model Text Classification & Sentiment Pipeline",
+  "version": "1.0.0",
+  "random_seed": 42,
+  "algorithm": "logistic_regression",
+  "feature_method": "tfidf",
+  "retrained": false,
+  "dataset_splits": {
+    "train": 45615,
+    "validation": 2000,
+    "test": 12284
+  },
+  "validation_metrics": {
+    "algorithm": "logistic_regression",
+    "feature_method": "tfidf",
+    "accuracy": 0.6645,
+    "precision_macro": 0.6363,
+    "recall_macro": 0.6665,
+    "f1_macro": 0.6433,
+    "cv_score_mean": 0.6325,
+    "train_time_sec": 30.579,
+    "selected": true
+  },
+  "test_metrics": {
+    "accuracy": 0.5936,
+    "precision_macro": 0.5855,
+    "recall_macro": 0.603,
+    "f1_weighted": 0.5933,
+    "f1_macro": 0.5905
+  },
+  "model_path": "C:\\Users\\ayush\\Downloads\\SA\\models\\sentiment_pipeline.pkl",
+  "completed_at": "2026-12-17T17:45:37.432508+00:00"
+}

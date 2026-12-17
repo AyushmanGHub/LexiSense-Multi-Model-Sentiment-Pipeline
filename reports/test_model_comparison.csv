@@ -1,0 +1,7 @@
+algorithm,accuracy,precision_macro,recall_macro,f1_macro,f1_weighted
+logistic_regression,0.5936,0.5855,0.603,0.5905,0.5933
+naive_bayes,0.5504,0.6078,0.5119,0.4725,0.4918
+svm,0.5809,0.5871,0.5621,0.5528,0.5688
+random_forest,0.5706,0.5741,0.5193,0.5318,0.5565
+xgboost,0.5426,0.6538,0.4541,0.4166,0.452
+neural_network,0.5742,0.5759,0.5752,0.5588,0.5689

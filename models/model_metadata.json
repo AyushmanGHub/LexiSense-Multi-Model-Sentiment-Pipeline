@@ -1,0 +1,34 @@
+{
+  "project": "LexiSense: Multi-Model Text Classification & Sentiment Pipeline",
+  "version": "1.0.0",
+  "algorithm": "logistic_regression",
+  "feature_method": "tfidf",
+  "label_ids": [
+    -1,
+    0,
+    1
+  ],
+  "labels": [
+    "Negative",
+    "Neutral",
+    "Positive"
+  ],
+  "dataset": {
+    "source": "huggingface",
+    "name": "cardiffnlp/tweet_eval",
+    "subset": "sentiment"
+  },
+  "random_seed": 42,
+  "validation_metrics": {
+    "algorithm": "logistic_regression",
+    "feature_method": "tfidf",
+    "accuracy": 0.6645,
+    "precision_macro": 0.6363,
+    "recall_macro": 0.6665,
+    "f1_macro": 0.6433,
+    "cv_score_mean": 0.6325,
+    "train_time_sec": 30.579,
+    "selected": true
+  },
+  "trained_at": "2026-12-17T17:37:33.573717+00:00"
+}
